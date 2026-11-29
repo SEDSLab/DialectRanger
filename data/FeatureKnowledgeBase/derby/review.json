@@ -36,7 +36,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -53,7 +53,7 @@
           "candidate:c6d2f17a12aca504a23cafd0"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "664522826bedb53cd13126f299def1ef14741c63340cac16265b51b308c661a9",
+        "decision_fingerprint": "012d06557177064923c99ec839f8898622eb4e014f96f108a5e01a5eb0b264b1",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:2455f5bc1da4eded80eab1b2",
         "independent_resolution_verified": false,
@@ -117,12 +117,12 @@
           "identity_occurrence:329efe555f05c05e2cd52471"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "196c8948c1a2d469519096286800830df021582e8bfec1ac167f61f3d6162b34",
+        "target_source_record_sha256": "edb750d5159445cd3c0a3cddf2eecc0da9fd2f5986a8c685a86b57d87f2ea6b4",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:2455f5bc1da4eded80eab1b2",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -133,7 +133,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "2e8ef5028b603a711aaf4c274315653e85371e30d0afbd3c72ce588c3abe1e9d"
+          "sha256": "5983c22bc68db1bd1fdf12c01a1fee1957452f1c4e181c0a10eadc01d8881736"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -170,7 +170,7 @@
     "publication": {
       "feature_id": "canonical:557e07e0030c8ff8242701a4",
       "identity_unit_id": "identity_unit:2455f5bc1da4eded80eab1b2",
-      "integrity_decision_fingerprint": "664522826bedb53cd13126f299def1ef14741c63340cac16265b51b308c661a9",
+      "integrity_decision_fingerprint": "012d06557177064923c99ec839f8898622eb4e014f96f108a5e01a5eb0b264b1",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -513,7 +513,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -530,7 +530,7 @@
           "candidate:65f9357bb2a263fc6e74e21f"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "28b69db221c324b2521388c3e2afb9cb2cf61a2bec5227d36c5b7c3361e4eb65",
+        "decision_fingerprint": "34f663fe9099ee17826fbdf5053be9388623de4c35156bf76ecc396492e969f6",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:35ee1db3d88dc9d4a04718d1",
         "independent_resolution_verified": false,
@@ -556,12 +556,12 @@
           "identity_occurrence:d8153de63db2513cf2be439d"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "61b7b6257bfdc843255e6bee29c3390007d00167534613f3761333039504f8f5",
+        "target_source_record_sha256": "6f96ea1eeebd0d0b122b2525f9f6dc5bb2dabe6521572712417d8fa91c057912",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:35ee1db3d88dc9d4a04718d1",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -572,7 +572,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "1bb2bb34bd82712f0351dcadfc16a4d7d9fdca39a77f8263ce5c63a6a1e195a8"
+          "sha256": "10ae5a6d7a12a96bcf3bdbf0d6786c35214e5af6eea1ac12ceedc5ec1480c86f"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -599,7 +599,7 @@
     "publication": {
       "feature_id": "canonical:05a182e0a5711e77a392a0ca",
       "identity_unit_id": "identity_unit:35ee1db3d88dc9d4a04718d1",
-      "integrity_decision_fingerprint": "28b69db221c324b2521388c3e2afb9cb2cf61a2bec5227d36c5b7c3361e4eb65",
+      "integrity_decision_fingerprint": "34f663fe9099ee17826fbdf5053be9388623de4c35156bf76ecc396492e969f6",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -800,7 +800,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -817,7 +817,7 @@
           "candidate:986f6de1769710c257884525"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "a4d89f5522c506c821c55e68625b1b9b678116a81616531bfcf2c4c74395fff8",
+        "decision_fingerprint": "f034432121e97fe53f27411b1d3463fd856fd190f6573afe395aa6996dc86106",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:3fb9864aa573d349bb47e47a",
         "independent_resolution_verified": false,
@@ -843,12 +843,12 @@
           "identity_occurrence:4b73680f0788e5e223537e9e"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "a46f03ffadf538b53d9a7be0520dcc999d7134eeb25d00e7cfd7f6315c6df36b",
+        "target_source_record_sha256": "c134f69e1e7a30ea6479427a823315076040a21c86d6e27c91b8ac37245e08a9",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:3fb9864aa573d349bb47e47a",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -859,7 +859,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "01e93261771b0b805ad280a59000a2e0a033ed939fd4263c82492823ab1cb045"
+          "sha256": "71ea648e7c0912ce56fdc496c2c2060bcd3ffa66c6b763448b768223e7d401aa"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -886,7 +886,7 @@
     "publication": {
       "feature_id": "canonical:7deab0f484fc5c3b63a0433f",
       "identity_unit_id": "identity_unit:3fb9864aa573d349bb47e47a",
-      "integrity_decision_fingerprint": "a4d89f5522c506c821c55e68625b1b9b678116a81616531bfcf2c4c74395fff8",
+      "integrity_decision_fingerprint": "f034432121e97fe53f27411b1d3463fd856fd190f6573afe395aa6996dc86106",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -1093,7 +1093,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -1110,7 +1110,7 @@
           "candidate:0dce780c05607aabfc9fe98f"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "569b37738f45a58cc911eca31332dbdafd14bdfa7e78e4ba1d3867885fb978af",
+        "decision_fingerprint": "6e2d53d090e8aec7dded3a03d29434694183cb77a1cb8b1f0605ce436218d11d",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:48283dae8d2dab3eb1563ad4",
         "independent_resolution_verified": false,
@@ -1174,12 +1174,12 @@
           "identity_occurrence:fba528fcc09ae52e02204021"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "e9d47979fa4f07e1011944e4ac56772b9424777b17ce5511a43eec6fca6f7b2c",
+        "target_source_record_sha256": "cb29c87c95c985e5467116613849e9bb70d24f37b490d465ab96fe38c30eb70a",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:48283dae8d2dab3eb1563ad4",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -1190,7 +1190,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "c3c551c84a1f08690a934f5c5a8344144f5ede98d606761b798b0ccf65baa614"
+          "sha256": "c33b0b3736579b079bb075963a9837e0afdb93c461a08d82786f6842b81745ce"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -1227,7 +1227,7 @@
     "publication": {
       "feature_id": "canonical:fc68175900527a2b617b80ac",
       "identity_unit_id": "identity_unit:48283dae8d2dab3eb1563ad4",
-      "integrity_decision_fingerprint": "569b37738f45a58cc911eca31332dbdafd14bdfa7e78e4ba1d3867885fb978af",
+      "integrity_decision_fingerprint": "6e2d53d090e8aec7dded3a03d29434694183cb77a1cb8b1f0605ce436218d11d",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -1619,7 +1619,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -1636,7 +1636,7 @@
           "candidate:e30f390ffa70226742c4a3c6"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "0885f9fdd84833832ca24e8380072aa2a2fd5b7bf78f938c8dac286a6b470b8c",
+        "decision_fingerprint": "76fab15a53b1056816cf236b2895e132d6574e9fd9c23d038b7abecaff595cc6",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:4ca328e9ae01e5b8f8c377a9",
         "independent_resolution_verified": false,
@@ -1662,12 +1662,12 @@
           "identity_occurrence:f7b4f4d0502d7a4ffb526ca3"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "ecae9e1d1cc7030d21d46f342f3f28115d40ab549b72f167a7cabda77785cc54",
+        "target_source_record_sha256": "449c4dc94b5bf8466b7b085d0e7c73678e8ad98cc0dab1d6d535893ffc96af69",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:4ca328e9ae01e5b8f8c377a9",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -1678,7 +1678,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "25368b0759fb7d2adc3c3332e11b4dc1c4c27d5fd55bc17ef2c93789b04cbd98"
+          "sha256": "0a593b71fb761c9a46078e49eaee62f78fa1417e9dbb73107fed9861abd4620a"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -1705,7 +1705,7 @@
     "publication": {
       "feature_id": "canonical:a8b679ac22ea308ca60e51c1",
       "identity_unit_id": "identity_unit:4ca328e9ae01e5b8f8c377a9",
-      "integrity_decision_fingerprint": "0885f9fdd84833832ca24e8380072aa2a2fd5b7bf78f938c8dac286a6b470b8c",
+      "integrity_decision_fingerprint": "76fab15a53b1056816cf236b2895e132d6574e9fd9c23d038b7abecaff595cc6",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -1937,7 +1937,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -1955,7 +1955,7 @@
           "candidate:a9a5a49bf626c6365d0771b4"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "51a62f8d9b5a53a8ac950a9e54e43ca28761f0e421acfb0cf2e2d20c4ed51260",
+        "decision_fingerprint": "758e68ee4e2c0b6ecd5148cbc64b5083eefd3f7ecd43a9cf3246ea10c7d8ab3d",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:579b31f95fe4780ef9a1a8ac",
         "independent_resolution_verified": false,
@@ -1984,12 +1984,12 @@
           "identity_occurrence:ffc882d3678e8e8ee23e74bc"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "227d54c80151e86d1d77ddd5d83c2da25f276894a96bd65bccd2922b9832cadf",
+        "target_source_record_sha256": "7388df9940f424111b8a9208745c8ce029e2954dc476784e6a70af42f839f7e9",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:579b31f95fe4780ef9a1a8ac",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -2000,7 +2000,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "f1046b343535f64a671e97bb44b5794e256dd453f6cd6a9600ec9b5cdf775b6c"
+          "sha256": "4ff52caf777e327a5094c8243a069ce79fcae799f5df0203ad3981b4e6329956"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -2027,7 +2027,7 @@
     "publication": {
       "feature_id": "canonical:d34ad7fcc9fa8153cb4371d4",
       "identity_unit_id": "identity_unit:579b31f95fe4780ef9a1a8ac",
-      "integrity_decision_fingerprint": "51a62f8d9b5a53a8ac950a9e54e43ca28761f0e421acfb0cf2e2d20c4ed51260",
+      "integrity_decision_fingerprint": "758e68ee4e2c0b6ecd5148cbc64b5083eefd3f7ecd43a9cf3246ea10c7d8ab3d",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -2260,7 +2260,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -2277,7 +2277,7 @@
           "candidate:d8019080ad2a3376a64a7ed3"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "0828e540a5048fcbdae7baadfa8d35f84b1b9dd16c94f8dd7c60525703e0eacf",
+        "decision_fingerprint": "38db2584a2a3a8a3558e53a175eaf6ca1146cc0198849a22d1ecbc252173d7d1",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:5a8f994ce6379006eccc01c0",
         "independent_resolution_verified": false,
@@ -2322,12 +2322,12 @@
           "identity_occurrence:6effb75167bea91129cf78cd"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "69b8ea6229f8c2dc3e8fc30da80464cbbd9fd1f6498b5ad8cf1a42ee10c377a4",
+        "target_source_record_sha256": "48ba427345095bb2ed818885e4d0a3b6e0449a2011a33a2fd8d39d046839f5e2",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:5a8f994ce6379006eccc01c0",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -2338,7 +2338,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "d81aaec3954c38269d6ff59d6dd9b69283a110bbb9f1f0355ea3737f6dcf82d2"
+          "sha256": "87903ceaf7eed0cdd47b0c7979a415ae2d64323b5c46733c231988b8fba3ad31"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -2375,7 +2375,7 @@
     "publication": {
       "feature_id": "canonical:b84ac906616c17b6d58c5fc6",
       "identity_unit_id": "identity_unit:5a8f994ce6379006eccc01c0",
-      "integrity_decision_fingerprint": "0828e540a5048fcbdae7baadfa8d35f84b1b9dd16c94f8dd7c60525703e0eacf",
+      "integrity_decision_fingerprint": "38db2584a2a3a8a3558e53a175eaf6ca1146cc0198849a22d1ecbc252173d7d1",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -2720,7 +2720,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -2737,7 +2737,7 @@
           "candidate:9919e2b1c9e3ee3f77068f62"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "fcf9d4cc6395456ddfd3db360da75ef41ce2a1e850822311a4b11b78825f7883",
+        "decision_fingerprint": "93d46a7fa7b5fca83dd6de63dd6281b97e20d896426cc10aba3035af48d320ff",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:625eb4bbbc13b43a484d227c",
         "independent_resolution_verified": false,
@@ -2782,12 +2782,12 @@
           "identity_occurrence:f2434a2924e6b685f48469ed"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "faee97aa5f92802aee71172181191fc361423e45738b3da266c204bcbfb1ed41",
+        "target_source_record_sha256": "1184c405aecbab1fd10aff877ca3a577e8febbbedca285002be33ba91a09117f",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:625eb4bbbc13b43a484d227c",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -2798,7 +2798,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "c0e71918f5c5c57c166df779a0767c2d50af3d6e367022f96e47d1607930cdd1"
+          "sha256": "85b498d3e42deb4140d28d9e39dc273a0255a2f33bebffcf07feb2a147152cbf"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -2835,7 +2835,7 @@
     "publication": {
       "feature_id": "canonical:a6a9e1fa8e3d819689d83bfe",
       "identity_unit_id": "identity_unit:625eb4bbbc13b43a484d227c",
-      "integrity_decision_fingerprint": "fcf9d4cc6395456ddfd3db360da75ef41ce2a1e850822311a4b11b78825f7883",
+      "integrity_decision_fingerprint": "93d46a7fa7b5fca83dd6de63dd6281b97e20d896426cc10aba3035af48d320ff",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -3178,7 +3178,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -3195,7 +3195,7 @@
           "candidate:09771153aae27f16971bbb8d"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "c2dcd1bc2277cb514f2328738e67044fb1858c6f18ed1b92bdccd3296641bf09",
+        "decision_fingerprint": "495c46f19351bdd4d6169da8b9447c498427c0715480e244f84e6e0e006937a3",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:6363fc1dc62de9f2fb9ed429",
         "independent_resolution_verified": false,
@@ -3222,12 +3222,12 @@
           "identity_occurrence:d43143b2c61c68ce5dbbaf49"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "930c6a9ae61cd47822655fe49bbb94d633216d5eab4b6effb4e4845bcd1885ff",
+        "target_source_record_sha256": "4122d819a77ce9606627021491d7e7ac7a920fab2ae7fb8731c16d0413145524",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:6363fc1dc62de9f2fb9ed429",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -3238,7 +3238,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "424a264e473cb71c41f68f6e5a5e1ac7550d074583296ed2e4b0c23c462a4094"
+          "sha256": "8ffad96b609eba0ce720744236f5e2f897ec8bc83c28ffcde132b6ad67aa6d39"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -3265,7 +3265,7 @@
     "publication": {
       "feature_id": "canonical:a6dc1f9022114ee283330d7a",
       "identity_unit_id": "identity_unit:6363fc1dc62de9f2fb9ed429",
-      "integrity_decision_fingerprint": "c2dcd1bc2277cb514f2328738e67044fb1858c6f18ed1b92bdccd3296641bf09",
+      "integrity_decision_fingerprint": "495c46f19351bdd4d6169da8b9447c498427c0715480e244f84e6e0e006937a3",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -3466,7 +3466,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -3483,7 +3483,7 @@
           "candidate:92e0bc38e1055a1ff48947b8"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "2643abb9a8a3fc4dafc5ba7d76a1a80ffda4a8659a421c885d2991474b739fe7",
+        "decision_fingerprint": "bdea22eb1effaad93cf7e22a8c3454c9d3e87a2506aa2978669ee211d97a724c",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:66e06a938550e53030767296",
         "independent_resolution_verified": false,
@@ -3547,12 +3547,12 @@
           "identity_occurrence:fd5651ec1b6325e86ad3f8ca"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "e40ee8da768534b0d131e8d03c5cad8ed7a303f3c76e476cab7f125059b83f98",
+        "target_source_record_sha256": "d6529d8c88560ce239d54fde1b5a427bb9308fa431ad23ca50d7ad1be007b80d",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:66e06a938550e53030767296",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -3563,7 +3563,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "5d57b0db38a1af21335a435f19fd9d86a04ff10075a0ed001c6b3ee394401a80"
+          "sha256": "be62062c10a6d2b335cab025f1285ed6bbfe0d299ab29f157675d6283bd30174"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -3600,7 +3600,7 @@
     "publication": {
       "feature_id": "canonical:d795288de5a84aea42dc0ae8",
       "identity_unit_id": "identity_unit:66e06a938550e53030767296",
-      "integrity_decision_fingerprint": "2643abb9a8a3fc4dafc5ba7d76a1a80ffda4a8659a421c885d2991474b739fe7",
+      "integrity_decision_fingerprint": "bdea22eb1effaad93cf7e22a8c3454c9d3e87a2506aa2978669ee211d97a724c",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -3945,7 +3945,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -3962,7 +3962,7 @@
           "candidate:944038f678d2e967aec7b867"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "5ee1cbc43355958029c1395f4b93f7b38fe20872e8d0ae473e3d6aa43c665757",
+        "decision_fingerprint": "2cd6fe366d94a62a06eef638b73cfa53bc365db4e1ced85cf0b9e101ba27363e",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:6fcf8776bc0ab24186e47c86",
         "independent_resolution_verified": false,
@@ -4007,12 +4007,12 @@
           "identity_occurrence:af42bbdfff89d67ef37856b7"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "aa68ff268d22ea8a1902c7ccd5465fc69083901892b8c89cd83ac27e9d9b9132",
+        "target_source_record_sha256": "3967dda24b9c4ca34e561648f047780eb863bcab5cbe0cdeaa11c96a1f181d60",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:6fcf8776bc0ab24186e47c86",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -4023,7 +4023,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "3ba99027dd201af309a59055c1766cf2f76d8327e31fdf48727d493d9d5f9376"
+          "sha256": "6033701967d22d1e41d1fad3af21cc2e6a09fc980c6af2cc66e7db628330954b"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -4060,7 +4060,7 @@
     "publication": {
       "feature_id": "canonical:af25827351b27db1cbf1f6ae",
       "identity_unit_id": "identity_unit:6fcf8776bc0ab24186e47c86",
-      "integrity_decision_fingerprint": "5ee1cbc43355958029c1395f4b93f7b38fe20872e8d0ae473e3d6aa43c665757",
+      "integrity_decision_fingerprint": "2cd6fe366d94a62a06eef638b73cfa53bc365db4e1ced85cf0b9e101ba27363e",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -4405,7 +4405,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -4422,7 +4422,7 @@
           "candidate:a06d71c48946c4dd52a3538f"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "b8d8574db027fb2f4081627df4bc54d0b09fb44c5848e7c2aa870c3596d678c4",
+        "decision_fingerprint": "a503f214f7a7af10a27b12553703db466b19015d1e93e09cc2c7c435d010efc5",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:996e6354e176b4749345af00",
         "independent_resolution_verified": false,
@@ -4467,12 +4467,12 @@
           "identity_occurrence:547b7075db778848469215ce"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "8d5f33e1a8d6fcedbcba3c703a5e861573acb78381831bbb73850323c6e1cbe7",
+        "target_source_record_sha256": "50f535397bff67c49c799c3c70178cfd7bcb36aede2feef9681eadf00eff3391",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:996e6354e176b4749345af00",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -4483,7 +4483,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "2ee5de78eddd05d0ce174ff2521fbdde6e4f15f5a093bd6c104216bfc9af68fa"
+          "sha256": "f0122e82474585314cb3f25152dce4d8e21f7868ffec7a1afc506883478d10fb"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -4520,7 +4520,7 @@
     "publication": {
       "feature_id": "canonical:4ebca1e5b065501e23a1eb5b",
       "identity_unit_id": "identity_unit:996e6354e176b4749345af00",
-      "integrity_decision_fingerprint": "b8d8574db027fb2f4081627df4bc54d0b09fb44c5848e7c2aa870c3596d678c4",
+      "integrity_decision_fingerprint": "a503f214f7a7af10a27b12553703db466b19015d1e93e09cc2c7c435d010efc5",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -4863,7 +4863,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -4880,7 +4880,7 @@
           "candidate:f958077aba82d113892d7982"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "2d452a1f80b21520afed618a2eb4efce78f6aa366797623422a4664fe2aaaa79",
+        "decision_fingerprint": "5af1c6a1033e95001a26e8c68777e6ef315af263752e5b711537934671f32138",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:9a3fcbd9718749a3e15bd13f",
         "independent_resolution_verified": false,
@@ -4906,12 +4906,12 @@
           "identity_occurrence:b38980d0b25962742f4172a1"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "b50c667d3ab46aa5849735b5610e42b254d8dcd6fd2da8eebc8d08b2e376ef66",
+        "target_source_record_sha256": "9ca41d4b8104a1a2b3fab9ed9cbfde046b0888713720fa28b12c655aa0d9e4bb",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:9a3fcbd9718749a3e15bd13f",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -4922,7 +4922,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "325e748078253db8b9248da74de7caef51de5c3dafae64d39331358cd9ecfa15"
+          "sha256": "393cb8612c1f9a6a8af0e27de58e9b819fedd93a02bd12938a5dd447ee49b842"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -4949,7 +4949,7 @@
     "publication": {
       "feature_id": "canonical:04f69a4320d2b2a74c95a3df",
       "identity_unit_id": "identity_unit:9a3fcbd9718749a3e15bd13f",
-      "integrity_decision_fingerprint": "2d452a1f80b21520afed618a2eb4efce78f6aa366797623422a4664fe2aaaa79",
+      "integrity_decision_fingerprint": "5af1c6a1033e95001a26e8c68777e6ef315af263752e5b711537934671f32138",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -5158,7 +5158,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -5175,7 +5175,7 @@
           "candidate:83a9e7b078ad55a0b364f674"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "7a367f60f18b22a738219b5638a4495da784bc631a961b4d01af1fdb3139514a",
+        "decision_fingerprint": "71d29acc9bfb1fdba4124d7961a85f803c62e0cba72cb7d6dbe1e7e1c8a53778",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:abc9ada442d2f4f27aa5b828",
         "independent_resolution_verified": false,
@@ -5220,12 +5220,12 @@
           "identity_occurrence:ae5d94a3a9c2543248ea226a"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "cbb35350db92d1e60d304b8dfe39f4616fcab36a7b1456b373bb82e43bf5c8ea",
+        "target_source_record_sha256": "7721b75df4e7cb30e075c674de538cc043c4612f3aad4951020ad9bd3892e6d1",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:abc9ada442d2f4f27aa5b828",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -5236,7 +5236,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "5fb1cd9b4ae1fdc59ba6cfd891130ae218e41a0c9d692950ec7402cb49431f6a"
+          "sha256": "a81d165fa975fab50252327d61b2ac8b49e6111c494dbe1c699fa304db4dc49a"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -5273,7 +5273,7 @@
     "publication": {
       "feature_id": "canonical:16860dcceea150db3ed0e736",
       "identity_unit_id": "identity_unit:abc9ada442d2f4f27aa5b828",
-      "integrity_decision_fingerprint": "7a367f60f18b22a738219b5638a4495da784bc631a961b4d01af1fdb3139514a",
+      "integrity_decision_fingerprint": "71d29acc9bfb1fdba4124d7961a85f803c62e0cba72cb7d6dbe1e7e1c8a53778",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -5618,7 +5618,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
         "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
         "page_id": "page:39d029daf71ad33f34f9c7e9",
         "parent_ids": [
@@ -5635,7 +5635,7 @@
           "candidate:4743f40cef6812a6592df738"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "3481afc6c07b6a6424502512dbfca40efe5866842ae1911e681499a2834336ba",
+        "decision_fingerprint": "5e5924c0e78952ca33da40b91f0e8bc72fc80fca078c13d8d3b2f63b1e724875",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:b5e48cbba81b014157a7577f",
         "independent_resolution_verified": false,
@@ -5699,12 +5699,12 @@
           "identity_occurrence:220d66fefc102eeecb7475e6"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "8df989ccc1b2f1a5e37660da39150b81862277513230d0aa194cb5847ddb8691",
+        "target_source_record_sha256": "82d7d27b5ffac8e0cd15f9cfd89cf4ca401a396a999504f2be255ab37c50fe29",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:b5e48cbba81b014157a7577f",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_80e79d59e0c8d487.html",
             "page_hash": "593150f7b69dddeeb86b0a7188b71b6b6ba8fe97b67adc86ce17a0292d4cb72c",
             "page_id": "page:39d029daf71ad33f34f9c7e9",
             "parent_ids": [
@@ -5715,7 +5715,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj23075.html"
           },
-          "sha256": "5873434d677385f6c73c0a7a73b1e09ee36c96de2f28e1bb8da7a2e5fa04ded2"
+          "sha256": "2f43d7e6653d466563c319dffa9d753db298c1619888c08db385e257a1680bbd"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -5752,7 +5752,7 @@
     "publication": {
       "feature_id": "canonical:514b4f5464c47078db5e7f60",
       "identity_unit_id": "identity_unit:b5e48cbba81b014157a7577f",
-      "integrity_decision_fingerprint": "3481afc6c07b6a6424502512dbfca40efe5866842ae1911e681499a2834336ba",
+      "integrity_decision_fingerprint": "5e5924c0e78952ca33da40b91f0e8bc72fc80fca078c13d8d3b2f63b1e724875",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -6095,7 +6095,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
         "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
         "page_id": "page:01c4951a370f37b648ffd39c",
         "parent_ids": [
@@ -6112,7 +6112,7 @@
           "candidate:320280cd0535eae237f511cc"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "bba26543301ed8d895b7cf1503f07747e93b5fc45cdb9201b745f0e711e90dc2",
+        "decision_fingerprint": "08f1ebbfda7656cc4bc6c62fa62c74f72ee909381fd8f9de5ea0dfc28038f905",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:d7fe5da51ba15409d562195b",
         "independent_resolution_verified": false,
@@ -6138,12 +6138,12 @@
           "identity_occurrence:12c4ead80cc57d53a1e17dd9"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "c48b0449bc5b547c13b1ecb8b84c4860d82a826008d27d9819b92bd6617018a6",
+        "target_source_record_sha256": "95ae7f0adb70514b7c61695de37d40db086f4b77719efe40281c7bc802e21ed7",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:d7fe5da51ba15409d562195b",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_d9d5c4939b2b29d0.html",
             "page_hash": "34ac3ca835f6af655cfbf37b8cda05f63f90ec9ca5bb56baed1fd627e88bba6e",
             "page_id": "page:01c4951a370f37b648ffd39c",
             "parent_ids": [
@@ -6154,7 +6154,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj29026.html"
           },
-          "sha256": "1e9ffe17152b6aea6cdf65d4e751742962ff96c680cef86f00694879be1ab219"
+          "sha256": "ca8b8328016f4cf7a15299d1c88af5f55b63d033c63276d369537481750a12d0"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -6181,7 +6181,7 @@
     "publication": {
       "feature_id": "canonical:2effd99fb600b25e937ba4fb",
       "identity_unit_id": "identity_unit:d7fe5da51ba15409d562195b",
-      "integrity_decision_fingerprint": "bba26543301ed8d895b7cf1503f07747e93b5fc45cdb9201b745f0e711e90dc2",
+      "integrity_decision_fingerprint": "08f1ebbfda7656cc4bc6c62fa62c74f72ee909381fd8f9de5ea0dfc28038f905",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [
@@ -6388,7 +6388,7 @@
       "owner_evidence_correct": true,
       "provenance": {
         "dbms": "derby",
-        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+        "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
         "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
         "page_id": "page:6f281c114b45203d0be49328",
         "parent_ids": [
@@ -6408,7 +6408,7 @@
           "candidate:f4beacd2a16d4182d55e2a67"
         ],
         "contract_version": "PublicationIntegrity/v1",
-        "decision_fingerprint": "ab37cfd788bf12395873527622a7d091067e8c1ee2f127398104d3468cf10143",
+        "decision_fingerprint": "04bf9ecbbf80a3c36a2f2a70acc29a132b6981bb574eb426970e984bcffdb03c",
         "grounding_establishes_subject": false,
         "identity_unit_id": "identity_unit:f05f82c8858502f461cff20f",
         "independent_resolution_verified": false,
@@ -6443,12 +6443,12 @@
           "identity_occurrence:ded4720db75b418466b1e00f"
         ],
         "target_resolution": "AI_CLASSIFIED",
-        "target_source_record_sha256": "20f54135e0a861a866edd0632ced8610a8e7ba61e27aa75b82bf09c422c9d58e",
+        "target_source_record_sha256": "dc9c95e32504f11c1b01a65b6a564b297c3bb79370a94cd92bb701a94f0db140",
         "type_decision_ref": {
           "identity_unit_id": "identity_unit:f05f82c8858502f461cff20f",
           "provenance": {
             "dbms": "derby",
-            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_ca69a349b935476b92eed345dda04410/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
+            "html_path": "/home/runner/work/DialectRanger/DialectRanger/script/FeatureKnowledgeBase/.runtime/runs/derby_f338a9ff33f048cead68fffdd34105bd/scoped_discovery/corpus/pages/doc_7022d1a687277ebe.html",
             "page_hash": "b5a80ba4caeed9b9ec1b96473a714c6e0f20aef0079989827c3adc74170e1c01",
             "page_id": "page:6f281c114b45203d0be49328",
             "parent_ids": [
@@ -6459,7 +6459,7 @@
             "reason_codes": [],
             "source_url": "https://db.apache.org/derby/docs/10.17/ref/rrefsqlj19433.html"
           },
-          "sha256": "2b0cef5fc7d61ade267c44f23409361aefcf0743e16ab4b7ded7250af1fcea98"
+          "sha256": "48bfe1f165453d4bf53438fe807372cff2a41f6ba569db7c36b7508d9274970d"
         },
         "type_dependencies_resolved": true,
         "type_dependency_block_ids": [
@@ -6488,7 +6488,7 @@
     "publication": {
       "feature_id": "canonical:d7b0bd17166d7abbca0601f8",
       "identity_unit_id": "identity_unit:f05f82c8858502f461cff20f",
-      "integrity_decision_fingerprint": "ab37cfd788bf12395873527622a7d091067e8c1ee2f127398104d3468cf10143",
+      "integrity_decision_fingerprint": "04bf9ecbbf80a3c36a2f2a70acc29a132b6981bb574eb426970e984bcffdb03c",
       "publication_integrity_state": "REVIEW",
       "published": false,
       "reason_codes": [

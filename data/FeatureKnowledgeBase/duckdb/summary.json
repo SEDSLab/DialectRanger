@@ -1,17 +1,17 @@
 {
   "dbms": "duckdb",
-  "updated_at": "2026-11-21T23:42:23.509212+00:00",
-  "final_count": 718,
-  "review_count": 295,
+  "updated_at": "2026-11-29T00:07:56.166052+00:00",
+  "final_count": 725,
+  "review_count": 307,
   "by_type": {
-    "function": 598,
-    "operator": 57,
-    "datatype": 63
+    "function": 605,
+    "datatype": 63,
+    "operator": 57
   },
   "with_fields": {
-    "description": 699,
+    "description": 706,
     "syntax": 596,
-    "examples": 481
+    "examples": 479
   },
   "quality_status": "QUALITY_PARTIAL",
   "actual_model_calls": 0,
