@@ -1,12 +1,12 @@
 {
   "dbms": "duckdb",
-  "updated_at": "2026-11-29T00:07:56.166052+00:00",
+  "updated_at": "2026-12-06T00:31:15.470082+00:00",
   "final_count": 725,
   "review_count": 307,
   "by_type": {
+    "operator": 57,
     "function": 605,
-    "datatype": 63,
-    "operator": 57
+    "datatype": 63
   },
   "with_fields": {
     "description": 706,
